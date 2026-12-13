@@ -60,11 +60,11 @@ Wyszukiwanie binarne patrzy na środek pozostałego fragmentu listy. Gdy szukana
 ### Pomiary (poziom 1)
 
 | Szukana wartość | Jest na liście? | Kroki liniowo | Kroki binarnie |
-| --- | --- | --- | --- |
+| 3 | nie |16 |4 |
 | | | | |
 | | | | |
 
-Zdanie o różnicy:
+Zdanie o różnicy: Wyszukiwanie binarne zrobiło mniej kroków. Wyszukiwanie liniowe sprawdzało każdą liczbę na liście, podczas gdy binarne sprawdzało ,,po połowie,,
 
 ### Poziom 2 — błąd w kodzie od AI
 
