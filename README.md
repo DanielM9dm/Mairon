@@ -12,9 +12,9 @@ Programowanie nie jest wymagane. Pracujesz w przeglądarce, w serwisie GitHub. T
 
 ## Mój atlas
 
-- Pseudonim:
-- Adres strony GitHub Pages:
-- Repozytorium: adres z paska przeglądarki
+- Pseudonim: Mairon
+- Adres strony GitHub Pages: https://danielm9dm.github.io/Mairon/
+- Repozytorium: [adres z paska przeglądarki ](https://github.com/DanielM9dm/Mairon)
 
 Pseudonim zamiast imienia i nazwiska jest dozwolony. Nazwa konta GitHub i tak będzie widoczna przy commitach — w treści plików nie dopisuj numeru albumu, e-maila ani adresu.
 
